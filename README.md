@@ -121,6 +121,7 @@ Leetcode problems and solutions
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/katyayani-upadhyay/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/katyayani-upadhyay/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/katyayani-upadhyay/Leetcode/tree/master/0788-rotated-digits) |
+| [1201-ugly-number-iii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1622-fancy-sequence](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1622-fancy-sequence) |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1878-get-biggest-three-rhombus-sums-in-a-grid) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/katyayani-upadhyay/Leetcode/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
@@ -322,6 +323,7 @@ Leetcode problems and solutions
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/katyayani-upadhyay/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [1201-ugly-number-iii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2540-minimum-common-value](https://github.com/katyayani-upadhyay/Leetcode/tree/master/2540-minimum-common-value) |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3464-maximize-the-distance-between-points-on-a-square) |
@@ -451,6 +453,7 @@ Leetcode problems and solutions
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 ## Linked List
 |  |
@@ -475,4 +478,24 @@ Leetcode problems and solutions
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3934-smallest-unique-subarray) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
