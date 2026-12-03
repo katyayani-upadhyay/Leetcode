@@ -196,6 +196,7 @@ Leetcode problems and solutions
 |  |
 | ------- |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1306-jump-game-iii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1306-jump-game-iii) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
@@ -347,6 +348,7 @@ Leetcode problems and solutions
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
@@ -444,6 +446,7 @@ Leetcode problems and solutions
 ## Breadth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1306-jump-game-iii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1306-jump-game-iii) |
 | [1345-jump-game-iv](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1345-jump-game-iv) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
@@ -473,6 +476,7 @@ Leetcode problems and solutions
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3620-network-recovery-pathways) |
 ## Suffix Array
 |  |
@@ -498,4 +502,8 @@ Leetcode problems and solutions
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/katyayani-upadhyay/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
