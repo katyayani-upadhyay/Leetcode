@@ -175,6 +175,7 @@ Leetcode problems and solutions
 | [3331-find-subtree-sizes-after-changes](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3474-lexicographically-smallest-generated-string](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3474-lexicographically-smallest-generated-string) |
 | [3838-weighted-word-mapping](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3838-weighted-word-mapping) |
+| [3884-first-matching-character-from-both-ends](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -410,6 +411,7 @@ Leetcode problems and solutions
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3643-flip-square-submatrix-vertically](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3643-flip-square-submatrix-vertically) |
+| [3884-first-matching-character-from-both-ends](https://github.com/katyayani-upadhyay/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
